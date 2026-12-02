@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Vinicius Noma — Software Engineer · Backend · Payments · Distributed Systems">
+  <rect width="1200" height="240" rx="16" fill="#f6f8fa"/>
+  <rect x="48" y="64" width="6" height="112" rx="3" fill="#0969da"/>
+  <text x="80" y="118" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#1f2328">Vinicius Noma</text>
+  <text x="80" y="164" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#59636e">Software Engineer · Backend · Payments · Distributed Systems</text>
+  <text x="1152" y="208" text-anchor="end" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#d1d9e0">Node.js · TypeScript · Go</text>
+</svg>

@@ -19,7 +19,7 @@
       text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: SFMono-Regular, Consolas, Menlo, monospace; }
       .flow { stroke: #0969da; stroke-width: 2; fill: none; stroke-dasharray: 6 6; animation: dash 1.6s linear infinite; }
-      @keyframes dash { to { stroke-dashoffset: -24; } }
+      .caret { animation: blink 1.1s steps(1) infinite; } @keyframes blink { 50% { opacity: 0; } } .steam { opacity: 0; transform-box: fill-box; animation: rise 3s ease-in-out infinite; } .steam.s2 { animation-delay: 1s; } .steam.s3 { animation-delay: 2s; } @keyframes rise { 0% { opacity: 0; transform: translateY(6px); } 40% { opacity: .8; } 100% { opacity: 0; transform: translateY(-12px); } } @media (prefers-reduced-motion: reduce) { .caret, .steam { animation: none; } .steam { opacity: .6; } } @keyframes dash { to { stroke-dashoffset: -24; } }
       @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
       .chip { fill: #ffffff; stroke: #d0d7de; }
       .chip-t { fill: #1f2328; font-size: 15px; }
@@ -52,17 +52,39 @@
 
   <text x="64" y="284" font-size="15" fill="#6e7781">PT · EN · 日本語 (JLPT N1) · Remote from Brazil</text>
 
-    <!-- Layers: abstract hexagonal architecture, no labels -->
+    <!-- Laptop with abstract code + coffee mug -->
   <g>
-    <polygon points="1070.9,104.0 1070.9,232.0 960.0,296.0 849.1,232.0 849.1,104.0 960.0,40.0" fill="none" stroke="#c3ccd5" stroke-width="1.5"/>
-    <polygon class="flow" points="1039.7,122.0 1039.7,214.0 960.0,260.0 880.3,214.0 880.3,122.0 960.0,76.0"/>
-    <polygon points="1008.5,140.0 1008.5,196.0 960.0,224.0 911.5,196.0 911.5,140.0 960.0,112.0" fill="#8250df" fill-opacity="0.10" stroke="#8250df" stroke-width="2"/>
-    <circle cx="960" cy="168" r="10" fill="#0969da"/>
-    <circle cx="1070.9" cy="104.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
-    <circle cx="1070.9" cy="232.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
-    <circle cx="960.0" cy="296.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
-    <circle cx="849.1" cy="232.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
-    <circle cx="849.1" cy="104.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
-    <circle cx="960.0" cy="40.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
+    <rect x="770" y="58" width="300" height="184" rx="12" fill="#ffffff" stroke="#c3ccd5" stroke-width="1.5"/>
+    <rect x="782" y="70" width="276" height="160" rx="6" fill="#f6f8fa"/>
+    <circle cx="920" cy="64" r="2" fill="#c3ccd5"/>
+    <rect x="790" y="86" width="10" height="7" rx="2" fill="#c3ccd5"/>
+    <rect x="808" y="86" width="34" height="7" rx="3.5" fill="#8250df" opacity="0.9"/>
+    <rect x="848" y="86" width="84" height="7" rx="3.5" fill="#0969da" opacity="0.9"/>
+    <rect x="790" y="106" width="10" height="7" rx="2" fill="#c3ccd5"/>
+    <rect x="826" y="106" width="52" height="7" rx="3.5" fill="#0969da" opacity="0.9"/>
+    <rect x="884" y="106" width="96" height="7" rx="3.5" fill="#8c959f" opacity="0.9"/>
+    <rect x="790" y="126" width="10" height="7" rx="2" fill="#c3ccd5"/>
+    <rect x="826" y="126" width="26" height="7" rx="3.5" fill="#8250df" opacity="0.9"/>
+    <rect x="858" y="126" width="60" height="7" rx="3.5" fill="#1a7f37" opacity="0.9"/>
+    <rect x="924" y="126" width="44" height="7" rx="3.5" fill="#8c959f" opacity="0.9"/>
+    <rect x="790" y="146" width="10" height="7" rx="2" fill="#c3ccd5"/>
+    <rect x="844" y="146" width="132" height="7" rx="3.5" fill="#8c959f" opacity="0.9"/>
+    <rect x="790" y="166" width="10" height="7" rx="2" fill="#c3ccd5"/>
+    <rect x="844" y="166" width="40" height="7" rx="3.5" fill="#8250df" opacity="0.9"/>
+    <rect x="890" y="166" width="70" height="7" rx="3.5" fill="#9a6700" opacity="0.9"/>
+    <rect x="790" y="186" width="10" height="7" rx="2" fill="#c3ccd5"/>
+    <rect x="826" y="186" width="18" height="7" rx="3.5" fill="#8c959f" opacity="0.9"/>
+    <rect x="790" y="206" width="10" height="7" rx="2" fill="#c3ccd5"/>
+    <rect x="808" y="206" width="14" height="7" rx="3.5" fill="#8c959f" opacity="0.9"/>
+    <rect class="caret" x="966" y="163" width="2" height="13" fill="#0969da"/>
+    <path d="M752,242 H1088 L1110,262 Q1110,268 1104,268 H736 Q730,268 730,262 Z" fill="#ffffff" stroke="#c3ccd5" stroke-width="1.5"/>
+    <rect x="890" y="243" width="60" height="5" rx="2.5" fill="#c3ccd5"/>
+    <ellipse cx="1146" cy="266" rx="36" ry="5" fill="#eaeef2" stroke="#c3ccd5"/>
+    <circle cx="1172" cy="234" r="10" fill="none" stroke="#8250df" stroke-width="5"/>
+    <path d="M1122,212 H1170 V248 Q1170,262 1156,262 H1136 Q1122,262 1122,248 Z" fill="#8250df"/>
+    <ellipse cx="1146" cy="212" rx="24" ry="4" fill="#6f4e37"/>
+    <path class="steam s1" d="M1136,202 c-5,-6 5,-11 0,-17 c-5,-6 5,-11 0,-17" fill="none" stroke="#8c959f" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="steam s2" d="M1146,202 c-5,-6 5,-11 0,-17 c-5,-6 5,-11 0,-17" fill="none" stroke="#8c959f" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="steam s3" d="M1156,202 c-5,-6 5,-11 0,-17 c-5,-6 5,-11 0,-17" fill="none" stroke="#8c959f" stroke-width="2.5" stroke-linecap="round"/>
   </g>
 </svg>

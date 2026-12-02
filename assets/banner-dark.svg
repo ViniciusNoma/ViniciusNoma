@@ -1,7 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Vinicius Noma — Software Engineer · Backend · Payments · Distributed Systems">
-  <rect width="1200" height="240" rx="16" fill="#0d1117"/>
-  <rect x="48" y="64" width="6" height="112" rx="3" fill="#2f81f7"/>
-  <text x="80" y="118" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#e6edf3">Vinicius Noma</text>
-  <text x="80" y="164" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#8b949e">Software Engineer · Backend · Payments · Distributed Systems</text>
-  <text x="1152" y="208" text-anchor="end" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#3d444d">Node.js · TypeScript · Go</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Vinicius Noma — Software Engineer · Backend &amp; Payments · Distributed Systems">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7"/>
+      <stop offset="1" stop-color="#a371f7"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#30363d"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#2f81f7"/>
+    </marker>
+    <clipPath id="card"><rect width="1200" height="320" rx="18"/></clipPath>
+    <style>
+      text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: SFMono-Regular, Consolas, Menlo, monospace; }
+      .flow { stroke: #2f81f7; stroke-width: 2; fill: none; stroke-dasharray: 6 6; animation: dash 1.6s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -24; } }
+      @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+      .chip { fill: #161b22; stroke: #30363d; }
+      .chip-t { fill: #c9d1d9; font-size: 15px; }
+      .node { fill: #161b22; stroke: #3d444d; }
+      .node-t { fill: #c9d1d9; font-size: 15px; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)" opacity="0.55"/>
+    <rect width="1200" height="5" fill="url(#accent)"/>
+  </g>
+
+  <!-- Identity -->
+  <text x="64" y="112" font-size="54" font-weight="700" fill="#e6edf3">Vinicius Noma</text>
+  <text x="64" y="154" font-size="24" fill="#8b949e">Software Engineer · Backend &amp; Payments</text>
+  <text x="64" y="186" font-size="18" fill="#6e7681">Distributed systems · Idempotency · Clean Architecture</text>
+
+  <!-- Stack chips -->
+  <g class="mono">
+    <rect class="chip" x="64" y="214" width="88" height="32" rx="16"/><text class="chip-t mono" x="108" y="235" text-anchor="middle">Node.js</text>
+    <rect class="chip" x="162" y="214" width="112" height="32" rx="16"/><text class="chip-t mono" x="218" y="235" text-anchor="middle">TypeScript</text>
+    <rect class="chip" x="284" y="214" width="80" height="32" rx="16"/><text class="chip-t mono" x="324" y="235" text-anchor="middle">NestJS</text>
+    <rect class="chip" x="374" y="214" width="48" height="32" rx="16"/><text class="chip-t mono" x="398" y="235" text-anchor="middle">Go</text>
+    <rect class="chip" x="432" y="214" width="112" height="32" rx="16"/><text class="chip-t mono" x="488" y="235" text-anchor="middle">PostgreSQL</text>
+    <rect class="chip" x="554" y="214" width="58" height="32" rx="16"/><text class="chip-t mono" x="583" y="235" text-anchor="middle">AWS</text>
+  </g>
+
+  <text x="64" y="284" font-size="15" fill="#6e7681">PT · EN · 日本語 (JLPT N1) · Remote from Brazil</text>
+
+  <!-- Architecture sketch -->
+  <g>
+    <line class="flow" x1="840" y1="82" x2="884" y2="82" marker-end="url(#arrow)"/>
+    <line class="flow" x1="1010" y1="82" x2="1054" y2="82" marker-end="url(#arrow)"/>
+    <line class="flow" x1="950" y1="104" x2="950" y2="154" marker-end="url(#arrow)"/>
+    <line class="flow" x1="1010" y1="182" x2="1054" y2="182" marker-end="url(#arrow)"/>
+    <line class="flow" x1="1120" y1="204" x2="1120" y2="244" marker-end="url(#arrow)"/>
+
+    <rect class="node" x="720" y="60" width="120" height="44" rx="10"/>
+    <circle cx="740" cy="82" r="4" fill="#3fb950"/><text class="node-t mono" x="788" y="87" text-anchor="middle">Client</text>
+
+    <rect class="node" x="890" y="60" width="120" height="44" rx="10"/>
+    <circle cx="910" cy="82" r="4" fill="#2f81f7"/><text class="node-t mono" x="958" y="87" text-anchor="middle">API</text>
+
+    <rect class="node" x="1060" y="60" width="120" height="44" rx="10"/>
+    <circle cx="1080" cy="82" r="4" fill="#d29922"/><text class="node-t mono" x="1128" y="87" text-anchor="middle">S3</text>
+
+    <rect class="node" x="890" y="160" width="120" height="44" rx="10"/>
+    <circle cx="910" cy="182" r="4" fill="#a371f7"/><text class="node-t mono" x="958" y="187" text-anchor="middle">Queue</text>
+
+    <rect class="node" x="1060" y="160" width="120" height="44" rx="10"/>
+    <circle cx="1080" cy="182" r="4" fill="#2f81f7"/><text class="node-t mono" x="1128" y="187" text-anchor="middle">Worker</text>
+
+    <rect class="node" x="1060" y="250" width="120" height="44" rx="10"/>
+    <circle cx="1080" cy="272" r="4" fill="#d29922"/><text class="node-t mono" x="1128" y="277" text-anchor="middle">Postgres</text>
+
+    <text class="mono" x="720" y="284" font-size="13" fill="#6e7681">idempotent · retry-safe · observable</text>
+  </g>
 </svg>

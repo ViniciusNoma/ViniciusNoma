@@ -52,32 +52,17 @@
 
   <text x="64" y="284" font-size="15" fill="#6e7781">PT · EN · 日本語 (JLPT N1) · Remote from Brazil</text>
 
-  <!-- Architecture sketch -->
+    <!-- Layers: abstract hexagonal architecture, no labels -->
   <g>
-    <line class="flow" x1="840" y1="82" x2="884" y2="82" marker-end="url(#arrow)"/>
-    <line class="flow" x1="1010" y1="82" x2="1054" y2="82" marker-end="url(#arrow)"/>
-    <line class="flow" x1="950" y1="104" x2="950" y2="154" marker-end="url(#arrow)"/>
-    <line class="flow" x1="1010" y1="182" x2="1054" y2="182" marker-end="url(#arrow)"/>
-    <line class="flow" x1="1120" y1="204" x2="1120" y2="244" marker-end="url(#arrow)"/>
-
-    <rect class="node" x="720" y="60" width="120" height="44" rx="10"/>
-    <circle cx="740" cy="82" r="4" fill="#1a7f37"/><text class="node-t mono" x="788" y="87" text-anchor="middle">Client</text>
-
-    <rect class="node" x="890" y="60" width="120" height="44" rx="10"/>
-    <circle cx="910" cy="82" r="4" fill="#0969da"/><text class="node-t mono" x="958" y="87" text-anchor="middle">API</text>
-
-    <rect class="node" x="1060" y="60" width="120" height="44" rx="10"/>
-    <circle cx="1080" cy="82" r="4" fill="#9a6700"/><text class="node-t mono" x="1128" y="87" text-anchor="middle">S3</text>
-
-    <rect class="node" x="890" y="160" width="120" height="44" rx="10"/>
-    <circle cx="910" cy="182" r="4" fill="#8250df"/><text class="node-t mono" x="958" y="187" text-anchor="middle">Queue</text>
-
-    <rect class="node" x="1060" y="160" width="120" height="44" rx="10"/>
-    <circle cx="1080" cy="182" r="4" fill="#0969da"/><text class="node-t mono" x="1128" y="187" text-anchor="middle">Worker</text>
-
-    <rect class="node" x="1060" y="250" width="120" height="44" rx="10"/>
-    <circle cx="1080" cy="272" r="4" fill="#9a6700"/><text class="node-t mono" x="1128" y="277" text-anchor="middle">Postgres</text>
-
-    <text class="mono" x="720" y="284" font-size="13" fill="#6e7781">idempotent · retry-safe · observable</text>
+    <polygon points="1070.9,104.0 1070.9,232.0 960.0,296.0 849.1,232.0 849.1,104.0 960.0,40.0" fill="none" stroke="#c3ccd5" stroke-width="1.5"/>
+    <polygon class="flow" points="1039.7,122.0 1039.7,214.0 960.0,260.0 880.3,214.0 880.3,122.0 960.0,76.0"/>
+    <polygon points="1008.5,140.0 1008.5,196.0 960.0,224.0 911.5,196.0 911.5,140.0 960.0,112.0" fill="#8250df" fill-opacity="0.10" stroke="#8250df" stroke-width="2"/>
+    <circle cx="960" cy="168" r="10" fill="#0969da"/>
+    <circle cx="1070.9" cy="104.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
+    <circle cx="1070.9" cy="232.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
+    <circle cx="960.0" cy="296.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
+    <circle cx="849.1" cy="232.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
+    <circle cx="849.1" cy="104.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
+    <circle cx="960.0" cy="40.0" r="6" fill="#ffffff" stroke="#c3ccd5" stroke-width="2"/>
   </g>
 </svg>

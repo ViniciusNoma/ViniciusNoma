@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Vinicius Noma — Software Engineer · Backend · Payments · Distributed Systems" src="assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=436b542">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=436b542">
+  <img alt="Vinicius Noma — Software Engineer · Backend · Payments · Distributed Systems" src="assets/banner-dark.svg?v=436b542" width="100%">
 </picture>
 
 <p align="right"><sub><b>English</b> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português</a></sub></p>
